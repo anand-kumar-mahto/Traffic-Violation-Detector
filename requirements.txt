@@ -1,0 +1,68 @@
+# Core Dependencies
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Deep Learning - PyTorch
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0  # YOLOv8
+
+# TensorFlow (optional, for legacy models)
+tensorflow>=2.12.0
+
+# Image Processing
+scipy>=1.10.0
+scikit-image>=0.21.0
+
+# OCR and License Plate Recognition
+requests>=2.31.0
+ocr-space>=2.0.0
+platerecognizer>=1.0.0
+openalpr>=3.0.0
+
+# Roboflow Integration
+inference-sdk>=0.9.0
+roboflow>=1.0.0
+
+# Super Resolution (for LP enhancement)
+super-image>=0.1.0
+
+# GUI
+tkinter>=0.1.0
+ttkbootstrap>=1.10.0
+customtkinter>=5.2.0
+
+# Database
+sqlite3
+sqlalchemy>=2.0.0
+
+# PDF Generation
+reportlab>=4.0.0
+
+# Video Processing
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.8
+
+# Utilities
+tqdm>=4.65.0
+python-dotenv>=1.0.0
+PyYAML>=6.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Performance Profiling
+psutil>=5.9.0
+timeit
+
+# Optional: GPU Acceleration
+# cupy-cuda11x  # Uncomment for NVIDIA GPU
+# cupy-cuda12x
+
+# Optional: ONNX Runtime (faster inference)
+# onnxruntime-gpu>=1.15.0
+
+# Development
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.1.0

@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment Variables
+.env
+
+# PyTorch
+*.pth
+*.pt
+
+# YOLO Weights (keep only essential ones)
+weights/*.pt
+!weights/yolov8n.pt
+
+# Output Videos (generated during processing)
+*.mp4
+output*.mp4
+result*.mp4
+
+# Violation Reports (generated)
+*_violations.json
+
+# Database (optional - uncomment if you don't want to track)
+# data/vehicles.db
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary Files
+temp_*.jpg
+*.tmp
+
+# Test Videos (keep sample, remove personal test videos)
+# Uncomment below to ignore all test videos
+# try*.mp4
+# test*.mp4
